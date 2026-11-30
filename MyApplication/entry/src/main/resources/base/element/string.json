@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "煎蛋 - 用 Rust 核心驱动的阅读客户端"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "浏览煎蛋网新鲜事、无聊图、妹子图与树洞"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "煎蛋"
+    },
+    {
+      "name": "permission_internet_reason",
+      "value": "用于抓取煎蛋网文章、评论与图片内容"
+    },
+    {
+      "name": "permission_network_reason",
+      "value": "用于判断网络状态，离线时展示缓存内容"
+    }
+  ]
+}

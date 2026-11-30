@@ -1,0 +1,34 @@
+[package]
+name = "jandan_core"
+version = "0.1.0"
+edition = "2021"
+description = "Rust core (network, HTML/JSON parsing, data management) for the Jandan HarmonyOS app"
+license = "MIT"
+
+[lib]
+name = "jandan_core"
+# rlib   -> host unit/integration tests (cargo test)
+# staticlib -> linked into the OHOS NAPI shared object by CMake
+crate-type = ["rlib", "staticlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+scraper = "0.23"
+regex = "1"
+url = "2"
+# Keccak-256: the web login hashes the password client-side with CryptoJS
+# `SHA3(msg, {outputLength: 256})` (Keccak padding, not FIPS-202) before POSTing.
+sha3 = "0.10"
+# Blocking, pure-Rust HTTP client. rustls + webpki-roots avoids any OpenSSL /
+# aws-lc / CMake dependency, which is required for an OHOS cross build.
+ureq = { version = "2.12", default-features = false, features = ["tls", "gzip"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "unwind"
+
+[profile.dev]
+panic = "unwind"

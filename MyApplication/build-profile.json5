@@ -1,0 +1,57 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\TJZ\\.ohos\\config\\default_MyApplication_GR1uzDvN6ANPuav8HG5V6eoVCsO6aGXXnuVEv40fwxk=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BE89E83CFB3687C1E0F277739098E52C30BC85113338C09DA3325820A2A6303E1F0B2E92EAC57CB",
+          "profile": "C:\\Users\\TJZ\\.ohos\\config\\default_MyApplication_GR1uzDvN6ANPuav8HG5V6eoVCsO6aGXXnuVEv40fwxk=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\TJZ\\.ohos\\config\\default_MyApplication_GR1uzDvN6ANPuav8HG5V6eoVCsO6aGXXnuVEv40fwxk=.p12",
+          "storePassword": "0000001BBAFDA04AD4638DBFCC5486A91B32A95B07874528B71C558091D4CD97CC56241989752D1F0FF1AF"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          },
+          "nativeCompiler": "BiSheng"
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

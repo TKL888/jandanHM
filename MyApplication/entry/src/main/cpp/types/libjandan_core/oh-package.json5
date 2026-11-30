@@ -1,0 +1,6 @@
+{
+  "name": "libjandan_core.so",
+  "version": "1.0.0",
+  "description": "Rust core NAPI bridge for the Jandan HarmonyOS app",
+  "types": "./index.d.ts"
+}
